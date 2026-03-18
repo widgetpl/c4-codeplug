@@ -1,0 +1,19 @@
+No.,Radio ID,Name,Call Type,Call Alert
+1,9,TG 9 Local,Group Call,None
+2,91,World-wide,Group Call,None
+3,92,Europe,Group Call,None
+4,99,TG 99 Simplex,Group Call,None
+5,260,TG 260 Poland,Group Call,None
+6,2600,TG 2600 Polonia,Group Call,None
+7,2601,TG 2601 SP1,Group Call,None
+8,2602,TG 2602 SP2,Group Call,None
+9,2603,TG 2603 SP3,Group Call,None
+10,2604,TG 2604 SP4,Group Call,None
+11,2605,TG 2605 SP5,Group Call,None
+12,2606,TG 2606 SP6,Group Call,None
+13,2607,TG 2607 SP7,Group Call,None
+14,2608,TG 2608 SP8,Group Call,None
+15,2609,TG 2609 SP9,Group Call,None
+16,4000,Unlink,Group Call,None
+17,260097,Echo,Private Call,None
+18,260099,APRS/RRS,Private Call,None
